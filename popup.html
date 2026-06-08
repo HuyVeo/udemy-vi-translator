@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>Udemy Dịch 🇻🇳</h1>
+
+    <label class="row">
+      <span>Bật dịch song ngữ</span>
+      <input type="checkbox" id="enabled" />
+    </label>
+
+    <label class="row">
+      <span>Hiện phụ đề gốc (click để tra từ)</span>
+      <input type="checkbox" id="showEnglish" />
+    </label>
+
+    <label class="row">
+      <span>Dịch sang</span>
+      <select id="target">
+        <option value="vi">Tiếng Việt</option>
+        <option value="en">English</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="zh-CN">中文 (giản thể)</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+      </select>
+    </label>
+
+    <label class="row">
+      <span>Cỡ chữ: <b id="fsv">22</b>px</span>
+      <input type="range" id="fontSize" min="12" max="44" />
+    </label>
+
+    <div class="words-head">
+      <span>📒 Sổ từ vựng (<span id="count">0</span>)</span>
+      <span>
+        <button id="export">Xuất CSV</button>
+        <button id="clear">Xóa hết</button>
+      </span>
+    </div>
+    <div id="words"></div>
+
+    <p class="note">
+      Mở 1 bài học Udemy, bật phụ đề (nút <b>CC</b>) trong trình phát, rồi xem
+      phụ đề song ngữ. Click vào từng từ tiếng Anh để tra nghĩa.
+    </p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

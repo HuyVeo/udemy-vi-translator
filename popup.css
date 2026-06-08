@@ -1,0 +1,72 @@
+* { box-sizing: border-box; }
+body {
+  width: 320px;
+  margin: 0;
+  padding: 12px 14px;
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 13px;
+  color: #1f2430;
+  background: #fff;
+}
+h1 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.row span { flex: 1; }
+select, input[type="range"] { max-width: 150px; }
+input[type="range"] { width: 150px; }
+
+.words-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 14px 0 6px;
+  font-weight: 600;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+.words-head button {
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  border-radius: 6px;
+  padding: 3px 7px;
+  font-size: 11px;
+  margin-left: 4px;
+}
+.words-head button:hover { background: #ececec; }
+
+#words {
+  max-height: 220px;
+  overflow-y: auto;
+}
+.word-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid #f1f1f1;
+}
+.word-item b { color: #1d6fd6; }
+.word-item .mean { color: #555; text-align: right; flex: 1; }
+.word-item .del {
+  cursor: pointer;
+  color: #c0392b;
+  border: none;
+  background: none;
+  font-size: 14px;
+}
+.empty { color: #999; padding: 8px 0; }
+.note {
+  margin-top: 12px;
+  color: #777;
+  font-size: 11px;
+  line-height: 1.5;
+}

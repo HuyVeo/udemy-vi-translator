@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Udemy Dịch Tiếng Việt (eJOY-style)",
+  "version": "1.0.0",
+  "description": "Hiển thị phụ đề Udemy song ngữ Anh - Việt, click từng từ để tra nghĩa, nghe phát âm và lưu sổ từ vựng.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://*.udemy.com/*",
+    "https://translate.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.udemy.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Udemy Dịch Tiếng Việt"
+  }
+}
